@@ -1,0 +1,26 @@
+{
+  "image": "11notes/openbao",
+  "name": "openbao",
+  "root": "/openbao",
+  "semver": {
+    "version": "2.7.3"
+  },
+  "readme": {
+    "description": "run openbao rootless and distroless.",
+    "introduction": "[openbao](https://github.com/openbao/openbao) (created by [openbao](https://github.com/openbao/)) is a software solution to manage, store, and distribute sensitive data including secrets, certificates, and keys.",
+    "built": {
+      "openbao": "https://github.com/openbao/openbao"
+    },
+    "distroless": {
+      "layers": [
+        "11notes/distroless",
+        "11notes/distroless:localhealth"
+      ]
+    },
+    "comparison": {
+      "image": "openbao/openbao"
+    }
+  },
+  "unraid": true,
+  "nobody": true
+}

@@ -1,5 +1,6 @@
 {
   "image": "11notes/openbao",
+  "platform": "amd64,arm64",
   "name": "openbao",
   "root": "/openbao",
   "semver": {

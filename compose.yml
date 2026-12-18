@@ -9,7 +9,7 @@ x-lockdown: &lockdown
 
 services:
   openbao:
-    image: "11notes/openbao:2.7.3"
+    image: "11notes/openbao:2.7.4"
     <<: *lockdown
     environment:
       TZ: "Europe/Zurich"
